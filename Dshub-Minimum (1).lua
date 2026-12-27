@@ -50,7 +50,7 @@ v466:AddMinimizeButton({
 local v496 = v466:MakeTab({"Settings", "settings"})
 local _ = v496:AddSection({"Settings"})
 
-local SAFE_RADIUS = 120
+local SAFE_RADIUS = 60
 -- Nguoi khong danh duoc: cung phe Marines, hoac nam trong danh sach Ally cua game.
 -- Khong doc duoc danh sach thi coi nhu KHONG phai ally (van tu dung cho an toan).
 local function IsAlly(other)
