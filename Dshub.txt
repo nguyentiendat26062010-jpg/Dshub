@@ -5,11 +5,9 @@ type Hooks = {
     OnRejected: (Text: string) -> (),
 }
 
-local Directory = "https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/Games"
+local Directory = "https://raw.githubusercontent.com/nguyentiendat26062010-jpg/Dshub/refs/heads/main/Dshub.txt"
 
 local Config = {
-    Discord = "https://discord.gg/quantumonyx",
-    Folder = "Quantum Onyx Hub",
     KeyFile = "Quantum Onyx Hub/Key.json",
     KeyLinks = {
         Lootlabs = "https://flowauth.net/reward/e4072a6b4b6a6852588eda32f85b4c24",
@@ -35,7 +33,7 @@ local Config = {
 }
 
 local Logos = {
-    Quantum = "rbxassetid://118609780884886",
+    Quantum = "rbxassetid://92346922371118",
     Lootlabs = "rbxassetid://77966747286275",
     Linkvertise = "rbxassetid://95349302036454",
     ["Unlock premium"] = "rbxassetid://91060453625443",
@@ -60,13 +58,13 @@ local LuarmorMessages = {
 }
 
 local Theme = {
-    Base = Color3.fromRGB(12, 8, 22),
-    Deep = Color3.fromRGB(26, 15, 50),
-    Line = Color3.fromRGB(60, 46, 92),
-    Accent = Color3.fromRGB(142, 72, 255),
+    Base = Color3.fromRGB(0, 0, 0),
+    Deep = Color3.fromRGB(8, 20, 38),
+    Line = Color3.fromRGB(24, 54, 92),
+    Accent = Color3.fromRGB(50, 149, 255),
     Text = Color3.fromRGB(246, 241, 235),
-    Soft = Color3.fromRGB(200, 188, 224),
-    Muted = Color3.fromRGB(150, 136, 182),
+    Soft = Color3.fromRGB(200, 216, 234),
+    Muted = Color3.fromRGB(130, 155, 184),
     Pass = Color3.fromRGB(92, 240, 170),
     Fail = Color3.fromRGB(255, 92, 72),
     Warn = Color3.fromRGB(255, 196, 84),
@@ -392,11 +390,11 @@ function Pill:Track(Delay: number)
         task.wait(Delay)
         local Tracked = Launcher:Booting()
         while Launcher:Booting() do
-            self:Show("Loading Quantum Onyx", "This can take up to a minute", Theme.Accent)
+            self:Show("Loading Dshub", "This can take up to a minute", Theme.Accent)
             task.wait(0.5)
         end
         if Tracked and not getgenv().QuantumBoot and not Launcher.Failed then
-            self:Show("Quantum Onyx is ready", "Everything is loaded", Theme.Pass, 1)
+            self:Show("Dshub is ready", "Everything is loaded", Theme.Pass, 1)
             task.wait(1.5)
         end
         self:Hide()
