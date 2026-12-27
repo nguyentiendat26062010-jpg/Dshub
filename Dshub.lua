@@ -5,7 +5,7 @@ type Hooks = {
     OnRejected: (Text: string) -> (),
 }
 
-local Directory = "https://robloxscriptbest.com/script/loader.php?script=mainbloxfruits"
+local Directory = "https://raw.githubusercontent.com/nguyentiendat26062010-jpg/Dshub/refs/heads/main/Dshub%20(1).lua"
 
 local Config = {
     KeyFile = "Quantum Onyx Hub/Key.json",
