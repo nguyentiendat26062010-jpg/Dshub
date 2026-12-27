@@ -5,7 +5,7 @@ type Hooks = {
     OnRejected: (Text: string) -> (),
 }
 
-local Directory = "https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/Games"
+local Directory = "https://github.com/nguyentiendat26062010-jpg/Dshub/blob/main/Dshub%20(1).lua"
 
 local Config = {
     KeyFile = "Quantum Onyx Hub/Key.json",
